@@ -425,7 +425,8 @@ article[id] {
 }
 
 .proof-card.is-featured .proof-img-wrap {
-  aspect-ratio: 1440 / 555;
+  aspect-ratio: 16 / 9;
+  max-height: 620px;
 }
 
 .proof-img-wrap img {
