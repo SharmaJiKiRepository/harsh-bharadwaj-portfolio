@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'harsh_bharadwaj_editorial_v2';
+const STORAGE_KEY = 'harsh_bharadwaj_editorial_v3';
 
 const DEFAULT_CONFIG = {
   ownerName: 'Harsh Bharadwaj',
@@ -12,33 +12,11 @@ const DEFAULT_CONFIG = {
       sector: 'Patisserie & Celebration Cakes',
       handle: '@amintiriindia',
       instagramUrl: 'https://www.instagram.com/amintiriindia/',
-      locations: 'Museum Road · HSR Layout · amintiri.in',
-      layout: 'spread-photo-left',
-      image: (window.__EMBEDDED_IMAGES__ && window.__EMBEDDED_IMAGES__.amintiri) || './assets/amintiri.jpg',
-      caption: 'Fig. 01 — Signature high-ticket SKUs: Chocolate Pistachio Kunafa (₹1,540), Lotus Biscoff Pull-Up (₹1,540), Viral London Chocolate (₹2,310).',
-      mandate: 'Moving high-ticket celebration cake buyers off 25% commission apps and onto direct web checkout.',
-      context: 'Celebration cakes carry high urgency and strong order values, yet most patisseries surrender nearly a quarter of top-line revenue and every buyer phone number to food delivery aggregators.',
-      vision: 'Establish Amintiri as Bengaluru’s default celebration centerpiece rather than another dessert kitchen discounting on aggregator carousels.',
-      network: 'Built a 7 km warm viewer and DM engager pool around recognizable Bengaluru hosting, anniversary, and gifting moments across Museum Road and HSR.',
       adSpend: 145000,
       conversions: 460,
       conversionUnit: 'Direct Web & DM Orders',
       aov: 1780,
-      marginNote: '~₹1.96L/mo retained vs. 24% app cut',
-      plays: [
-        {
-          title: 'Occasion-led hooks over studio cake turntables',
-          detail: 'Replaced sterile catalog clips with real Bengaluru gifting moments: 11 PM forgotten-anniversary rescues, founder milestone cakes, and Sunday dinner-host tables built around Pull-Up and Pistachio Kunafa cakes.'
-        },
-        {
-          title: 'Warm-pool retargeting straight to amintiri.in',
-          detail: 'Served SKU-matched Meta conversion ads exclusively to 50%+ local video viewers and Instagram engagers within delivery radius, capturing the full ₹1,780 basket directly.'
-        },
-        {
-          title: '45-day repeat gifting & festive cohorts',
-          detail: 'Segmented past celebration buyers into custom Meta cohorts ahead of festive and corporate gifting windows with Macaron boxes and Pistachio Kunafa Brownie loaves (₹670–₹1,520).'
-        }
-      ]
+      marginNote: '~₹1.96L/mo saved vs. app cut'
     },
     {
       id: 'trippygoat',
@@ -46,33 +24,11 @@ const DEFAULT_CONFIG = {
       sector: 'Specialty Coffee & Wine Bar',
       handle: '@trippygoatcafe',
       instagramUrl: 'https://www.instagram.com/trippygoatcafe/',
-      locations: 'Ashok Nagar / MG Road · Cunningham Rd · RMZ Ecoworld',
-      layout: 'spread-photo-right',
-      image: (window.__EMBEDDED_IMAGES__ && window.__EMBEDDED_IMAGES__.trippygoat) || './assets/trippy-goat.jpg',
-      caption: 'Fig. 02 — Daypart unit-economics shift: South Indian manual pour-overs by day (₹240) transitioning into evening wine & small-plates tables (₹2,150 avg).',
-      mandate: 'Shifting post-5 PM capacity from single-coffee laptop sessions to high-margin wine and dining tables.',
-      context: 'A hybrid specialty coffee house and wine bar lives on its evening transition. Generic cafe reels fill prime evening seats with ₹250 four-hour laptop sitters while wine inventory sits untouched.',
-      vision: 'Honor Western Ghats farm-to-cup coffee craft by day while building an unpretentious, conversational evening wine culture after dusk.',
-      network: 'Separated two distinct local circles: weekday CBD and Bellandur specialty coffee regulars, and Thursday-to-Sunday wine-and-small-plates social groups.',
       adSpend: 110000,
       conversions: 310,
-      conversionUnit: 'Reserved Evening & Tasting Tables',
+      conversionUnit: 'Reserved Evening Tables',
       aov: 2150,
-      marginNote: '₹355 cost per ₹2,150 evening table',
-      plays: [
-        {
-          title: 'The 5 PM daypart creative split',
-          detail: 'Built separate editorial tracks for daytime estate-brew purists and evening diners, stripping sommelier stiffness out of wine content so younger Bengaluru groups ordered bottles comfortably.'
-        },
-        {
-          title: 'Click-to-DM wine tasting & table funnels',
-          detail: 'Ran Wednesday-to-Saturday Meta DM booking campaigns within 4 km of Ashok Nagar and RMZ Ecoworld around wine-tasting pop-ups and weekend dinner tables.'
-        },
-        {
-          title: 'Courtyard & Sunday brunch community loops',
-          detail: 'Turned weekend courtyard regulars and pet-friendly brunch tables into recurring organic distribution nodes whose tagged stories seeded local lookalike pools each week.'
-        }
-      ]
+      marginNote: '₹355 CAC per ₹2,150 table'
     },
     {
       id: 'kathe',
@@ -80,38 +36,14 @@ const DEFAULT_CONFIG = {
       sector: 'Vegetarian Coffee & Matcha Sanctuary',
       handle: '@kathe.blr',
       instagramUrl: 'https://www.instagram.com/kathe.blr/',
-      locations: 'HSR Layout (27th Main) · Basavanagudi (Gandhi Bazaar)',
-      layout: 'spread-photo-left',
-      image: (window.__EMBEDDED_IMAGES__ && window.__EMBEDDED_IMAGES__.kathe) || './assets/kathe.jpg',
-      caption: 'Fig. 03 — Neighborhood ritual anchors: Iced Matcha Cloud (₹259), Spanish Latte (₹249), and made-to-order croissants across HSR & Basavanagudi.',
-      mandate: 'Compounding ₹139 hyperlocal first visits into twice-a-month neighborhood coffee and matcha regulars.',
-      context: 'In cafe-saturated HSR Layout and heritage Basavanagudi, one-off curiosity visits never pay back ad spend. Because “Kathe” means story in Kannada, we built neighborhood ritual stories engineered for 30-day repeat frequency.',
-      vision: 'Own the unhurried third place between home and office from 8 AM to 11 PM across two distinct Bengaluru neighborhoods.',
-      network: 'Wove HSR founders and remote designers together with Basavanagudi students and readers through regular-led corner-table vignettes.',
       adSpend: 75000,
       conversions: 540,
-      conversionUnit: 'Tracked New Regulars (1.9x 30d visits)',
+      conversionUnit: 'New Regulars (1.9× 30d)',
       aov: 885,
-      marginNote: '₹139 first-visit walk-in CAC',
-      plays: [
-        {
-          title: '“Kathe” corner-table micro-stories',
-          detail: 'Filmed calm documentary vignettes around why regulars return to the same table on HSR 27th Main and near Gandhi Bazaar, earning organic shares inside local peer circles.'
-        },
-        {
-          title: 'Dayparted 2.5 km matcha & bake pairings',
-          detail: 'Scheduled pin-drop ads strictly ahead of morning work blocks (7:30–10:30 AM) and afternoon slumps (3:30–6:00 PM), pairing Iced Matcha Cloud or Spanish Latte with fresh croissants (₹465 avg check).'
-        },
-        {
-          title: 'Branch reservation & 30-day habit retargeting',
-          detail: 'Directed remote-work and weekend groups to kathecoffeeblr.in’s branch reservation form while re-engaging first-time visitors on weekday mornings (₹465 check × 1.9 visits = ₹885 30-day value).'
-        }
-      ]
+      marginNote: '₹139 first-visit walk-in CAC'
     }
   ]
 };
-
-const ROMANS = ['I', 'II', 'III', 'IV'];
 
 function formatINR(n) {
   return '₹' + Math.round(n).toLocaleString('en-IN');
@@ -135,11 +67,6 @@ function loadState() {
     if (!raw) return structuredClone(DEFAULT_CONFIG);
     const parsed = JSON.parse(raw);
     if (!parsed.brands || parsed.brands.length !== 3) return structuredClone(DEFAULT_CONFIG);
-    // Preserve runtime image URIs
-    parsed.brands.forEach((b, i) => {
-      b.image = DEFAULT_CONFIG.brands[i].image;
-      b.layout = DEFAULT_CONFIG.brands[i].layout;
-    });
     return { ...structuredClone(DEFAULT_CONFIG), ...parsed };
   } catch {
     return structuredClone(DEFAULT_CONFIG);
@@ -157,7 +84,7 @@ function buildWhatsAppHref(customText) {
   return digits ? `https://wa.me/${digits}?text=${msg}` : `https://wa.me/?text=${msg}`;
 }
 
-function renderAll() {
+function syncDynamicMetrics() {
   document.querySelectorAll('[data-owner-name]').forEach((el) => {
     el.textContent = state.ownerName;
   });
@@ -169,153 +96,96 @@ function renderAll() {
     el.href = emailHref;
     if (el.dataset.emailText === 'true') el.textContent = state.email;
   });
-
   document.querySelectorAll('[data-wa-link]').forEach((el) => {
     el.href = buildWhatsAppHref();
   });
 
-  // Aggregate figures
-  let totalSpend = 0;
-  let totalRev = 0;
-  let totalConv = 0;
-
+  let totalSpend = 0, totalRev = 0, totalConv = 0;
+  let maxRev = 1;
   state.brands.forEach((b) => {
+    const rev = Number(b.conversions) * Number(b.aov);
     totalSpend += Number(b.adSpend);
-    totalRev += Number(b.conversions) * Number(b.aov);
+    totalRev += rev;
     totalConv += Number(b.conversions);
+    if (rev > maxRev) maxRev = rev;
   });
-
-  const blendedRoas = totalSpend > 0 ? (totalRev / totalSpend).toFixed(2) : '0.00';
+  const blended = totalSpend > 0 ? (totalRev / totalSpend).toFixed(2) : '0.00';
 
   const figRev = document.getElementById('figTotalRev');
   const figRoas = document.getElementById('figBlendedRoas');
   const figSpend = document.getElementById('figSpendNote');
-  const figConv = document.getElementById('figTotalConv');
-
   if (figRev) figRev.textContent = `${formatLakhs(totalRev)}/mo`;
-  if (figRoas) figRoas.textContent = `${blendedRoas}×`;
-  if (figSpend) figSpend.textContent = `On ${formatLakhs(totalSpend)} monthly Meta spend`;
-  if (figConv) figConv.textContent = totalConv.toLocaleString('en-IN');
+  if (figRoas) figRoas.textContent = `${blended}× blended · ${totalConv.toLocaleString('en-IN')} orders`;
+  if (figSpend) figSpend.textContent = `${blended}× return on ${formatLakhs(totalSpend)} Meta spend`;
 
-  // Render 3 Editorial Chapters
-  const workContainer = document.getElementById('workChapters');
-  if (workContainer) {
-    workContainer.innerHTML = state.brands
-      .map((b, idx) => {
-        const rev = b.conversions * b.aov;
-        const roas = b.adSpend > 0 ? (rev / b.adSpend).toFixed(2) : '0.00';
+  // Update each brand card econ strip & ratio bar
+  state.brands.forEach((b) => {
+    const rev = b.conversions * b.aov;
+    const roas = b.adSpend > 0 ? (rev / b.adSpend).toFixed(2) : '0.00';
+    const spendPct = rev > 0 ? Math.max(8, Math.min(45, Math.round((b.adSpend / rev) * 100))) : 20;
 
-        const playsRows = b.plays
-          .map(
-            (p, pIdx) => `
-            <div class="spec-row">
-              <span class="spec-roman">${ROMANS[pIdx] || pIdx + 1}.</span>
-              <h4 class="spec-title">${escapeHtml(p.title)}</h4>
-              <p class="spec-detail">${escapeHtml(p.detail)}</p>
-            </div>`
-          )
-          .join('');
+    const revEl = document.querySelector(`[data-brand-rev="${b.id}"]`);
+    const roasEl = document.querySelector(`[data-brand-roas="${b.id}"]`);
+    const spendNoteEl = document.querySelector(`[data-brand-spend-note="${b.id}"]`);
+    const convEl = document.querySelector(`[data-brand-conv="${b.id}"]`);
+    const aovEl = document.querySelector(`[data-brand-aov="${b.id}"]`);
+    const marginEl = document.querySelector(`[data-brand-margin="${b.id}"]`);
+    const ratioSpendEl = document.querySelector(`[data-ratio-spend="${b.id}"]`);
+    const ratioLabelEl = document.querySelector(`[data-ratio-label="${b.id}"]`);
+    const idxMetricEl = document.querySelector(`[data-idx-metric="${b.id}"]`);
 
-        return `
-        <article class="case-chapter" id="brand-${escapeHtml(b.id)}">
-          <header class="chapter-head">
-            <span class="chapter-idx">0${idx + 1} / 03</span>
-            <div class="chapter-title-block">
-              <h3 class="chapter-brand">${escapeHtml(b.name)}</h3>
-              <p class="chapter-sub">${escapeHtml(b.sector)} — ${escapeHtml(b.locations)}</p>
-            </div>
-            <div class="chapter-handle-col">
-              <a href="${escapeHtml(b.instagramUrl)}" target="_blank" rel="noopener noreferrer" class="handle-link">${escapeHtml(b.handle)} ↗</a>
-            </div>
-          </header>
+    if (revEl) revEl.textContent = `${formatINR(rev)}/mo`;
+    if (roasEl) roasEl.textContent = `${roas}×`;
+    if (spendNoteEl) spendNoteEl.textContent = `${formatINR(b.adSpend)} spend`;
+    if (convEl) convEl.textContent = b.conversions.toLocaleString('en-IN');
+    if (aovEl) aovEl.textContent = formatINR(b.aov);
+    if (marginEl) marginEl.textContent = b.marginNote;
+    if (ratioSpendEl) ratioSpendEl.style.width = `${spendPct}%`;
+    if (ratioLabelEl) ratioLabelEl.textContent = `Spend ${formatLakhs(b.adSpend)}  →  Gross ${formatLakhs(rev)} (${roas}×)`;
+    if (idxMetricEl) idxMetricEl.textContent = `${formatLakhs(rev)}/mo · ${roas}×`;
+  });
 
-          <div class="chapter-spread ${escapeHtml(b.layout)}">
-            <figure class="chapter-figure">
-              <div class="chapter-photo-frame" data-img-key="${escapeHtml(b.id)}" style="background-image: url('${b.image}')"></div>
-              <figcaption class="chapter-figcaption">${escapeHtml(b.caption)}</figcaption>
-            </figure>
-
-            <div class="chapter-brief">
-              <h4 class="chapter-mandate">${escapeHtml(b.mandate)}</h4>
-              <p class="chapter-context">${escapeHtml(b.context)}</p>
-
-              <div class="chapter-notes">
-                <div class="note-pair">
-                  <strong>Brand Vision</strong>
-                  <p>${escapeHtml(b.vision)}</p>
-                </div>
-                <div class="note-pair">
-                  <strong>Network Built</strong>
-                  <p>${escapeHtml(b.network)}</p>
-                </div>
-              </div>
-
-              <div class="chapter-econ" aria-label="Commercial metrics">
-                <div class="econ-cell">
-                  <span>Ad-Driven Revenue</span>
-                  <strong>${formatINR(rev)}/mo</strong>
-                  <small>${escapeHtml(b.marginNote)}</small>
-                </div>
-                <div class="econ-cell">
-                  <span>Return / Spend</span>
-                  <strong>${roas}× ROAS</strong>
-                  <small>${formatINR(b.adSpend)} monthly Meta spend</small>
-                </div>
-                <div class="econ-cell">
-                  <span>Monthly Volume</span>
-                  <strong>${b.conversions.toLocaleString('en-IN')}</strong>
-                  <small>${escapeHtml(b.conversionUnit)}</small>
-                </div>
-                <div class="econ-cell">
-                  <span>Unit Value</span>
-                  <strong>${formatINR(b.aov)}</strong>
-                  <small>Menu / 30-day guest value</small>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="plays-spec">
-            <div class="plays-spec-label">
-              <span class="meta-label">Commercial Execution</span>
-              <strong>How the network monetized</strong>
-            </div>
-            <div class="plays-spec-list">
-              ${playsRows}
-            </div>
-          </div>
-        </article>`;
-      })
-      .join('');
+  // Update visual chart
+  const chartMount = document.getElementById('ledgerChartMount');
+  if (chartMount) {
+    chartMount.innerHTML = state.brands.map((b) => {
+      const rev = b.conversions * b.aov;
+      const roas = b.adSpend > 0 ? (rev / b.adSpend).toFixed(2) : '0.00';
+      const revW = Math.max(20, Math.round((rev / maxRev) * 100));
+      const spendW = Math.max(8, Math.round((b.adSpend / maxRev) * 100));
+      return `<div class="lc-row">
+        <div class="lc-brand">${escapeHtml(b.name)}<small>${escapeHtml(b.handle)}</small></div>
+        <div class="lc-bars">
+          <div class="lc-bar-line"><div class="lc-bar-spend" style="width:${spendW}%"></div><span class="lc-val">${formatINR(b.adSpend)} spend</span></div>
+          <div class="lc-bar-line"><div class="lc-bar-rev" style="width:${revW}%"></div><span class="lc-val">${formatINR(rev)} gross</span></div>
+        </div>
+        <div class="lc-roas">${roas}× ROAS</div>
+      </div>`;
+    }).join('');
   }
 
-  // Render Ledger Table
+  // Update ledger table
   const ledgerWrap = document.getElementById('ledgerTableMount');
   if (ledgerWrap) {
-    const rows = state.brands
-      .map((b) => {
-        const rev = b.conversions * b.aov;
-        const roas = b.adSpend > 0 ? (rev / b.adSpend).toFixed(2) : '0.00';
-        return `<tr>
-          <td class="tbl-brand">
-            <strong>${escapeHtml(b.name)}</strong>
-            <a href="${escapeHtml(b.instagramUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(b.handle)} ↗</a>
-          </td>
-          <td>${escapeHtml(b.conversionUnit)}</td>
-          <td class="num">${formatINR(b.aov)}</td>
-          <td class="num">${formatINR(b.adSpend)}</td>
-          <td class="num">${b.conversions.toLocaleString('en-IN')}</td>
-          <td class="num">${roas}×</td>
-          <td class="num">${formatINR(rev)}</td>
-        </tr>`;
-      })
-      .join('');
+    const rows = state.brands.map((b) => {
+      const rev = b.conversions * b.aov;
+      const roas = b.adSpend > 0 ? (rev / b.adSpend).toFixed(2) : '0.00';
+      return `<tr>
+        <td class="tbl-brand"><strong>${escapeHtml(b.name)}</strong><a href="${escapeHtml(b.instagramUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(b.handle)} ↗</a></td>
+        <td>${escapeHtml(b.conversionUnit)}</td>
+        <td class="num">${formatINR(b.aov)}</td>
+        <td class="num">${formatINR(b.adSpend)}</td>
+        <td class="num">${b.conversions.toLocaleString('en-IN')}</td>
+        <td class="num">${roas}×</td>
+        <td class="num">${formatINR(rev)}</td>
+      </tr>`;
+    }).join('');
 
     ledgerWrap.innerHTML = `<table class="editorial-table">
       <thead>
         <tr>
           <th>Account</th>
-          <th>Monetization Mechanism</th>
+          <th>Conversion Channel</th>
           <th class="num">Unit Value</th>
           <th class="num">Monthly Spend</th>
           <th class="num">Volume</th>
@@ -329,7 +199,7 @@ function renderAll() {
           <td colspan="3">Combined Monthly Portfolio Model (3 Bengaluru Accounts)</td>
           <td class="num">${formatINR(totalSpend)}</td>
           <td class="num">${totalConv.toLocaleString('en-IN')}</td>
-          <td class="num">${blendedRoas}×</td>
+          <td class="num">${blended}×</td>
           <td class="num">${formatINR(totalRev)}</td>
         </tr>
       </tfoot>
@@ -337,49 +207,141 @@ function renderAll() {
   }
 }
 
-/* WHATSAPP QUICK-BRIEF COMPOSER */
+/* PROOF GALLERY FILTER TABS */
+function initFilters() {
+  const tabs = document.querySelectorAll('.filter-tab');
+  const cards = document.querySelectorAll('.proof-card');
+  if (!tabs.length) return;
+
+  tabs.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.filter;
+      tabs.forEach((t) => {
+        t.classList.toggle('active', t === btn);
+        t.setAttribute('aria-pressed', t === btn ? 'true' : 'false');
+      });
+      cards.forEach((card) => {
+        const show = filter === 'all' || card.dataset.category === filter;
+        card.hidden = !show;
+        if (filter !== 'all') {
+          card.classList.remove('is-featured');
+        } else if (card.dataset.defaultFeatured === 'true') {
+          card.classList.add('is-featured');
+        }
+      });
+    });
+  });
+}
+
+/* ZERO-DEPENDENCY FULLSCREEN LIGHTBOX */
+function initLightbox() {
+  const modal = document.getElementById('lightbox');
+  const imgEl = document.getElementById('lbImage');
+  const badgeEl = document.getElementById('lbBadge');
+  const capEl = document.getElementById('lbCaption');
+  const cntEl = document.getElementById('lbCounter');
+  const closeBtn = document.getElementById('lbClose');
+  const prevBtn = document.getElementById('lbPrev');
+  const nextBtn = document.getElementById('lbNext');
+  if (!modal || !imgEl) return;
+
+  let items = [];
+  let activeIdx = 0;
+
+  function buildList() {
+    items = [];
+    document.querySelectorAll('[data-lightbox-src]').forEach((el) => {
+      if (el.closest('[hidden]')) return;
+      items.push({
+        src: el.dataset.lightboxSrc,
+        badge: el.dataset.lightboxBadge || '',
+        caption: el.dataset.lightboxCaption || ''
+      });
+    });
+  }
+
+  function showAt(i) {
+    if (!items.length) return;
+    activeIdx = (i + items.length) % items.length;
+    const it = items[activeIdx];
+    imgEl.src = it.src;
+    imgEl.alt = it.caption || it.badge;
+    badgeEl.textContent = it.badge;
+    capEl.textContent = it.caption;
+    cntEl.textContent = `${String(activeIdx + 1).padStart(2, '0')} / ${String(items.length).padStart(2, '0')}`;
+  }
+
+  function openFor(target) {
+    buildList();
+    const src = target.dataset.lightboxSrc;
+    const found = items.findIndex((it) => it.src === src && it.caption === (target.dataset.lightboxCaption || ''));
+    showAt(found >= 0 ? found : 0);
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function close() {
+    modal.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('click', (e) => {
+    const trig = e.target.closest('[data-lightbox-src]');
+    if (trig) {
+      e.preventDefault();
+      openFor(trig);
+    }
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  if (prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); showAt(activeIdx - 1); });
+  if (nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); showAt(activeIdx + 1); });
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal || e.target.id === 'lbStage') close();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (modal.hidden) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') showAt(activeIdx - 1);
+    if (e.key === 'ArrowRight') showAt(activeIdx + 1);
+  });
+}
+
+/* WHATSAPP BRIEF COMPOSER */
 function initBriefForm() {
   const form = document.getElementById('whatsappBriefForm');
   if (!form) return;
-
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const name = document.getElementById('bfName').value.trim();
     const handle = document.getElementById('bfHandle').value.trim();
     const goal = document.getElementById('bfGoal').value.trim();
-
     const lines = [
       `Hi ${state.ownerName}, I reviewed your portfolio.`,
       name ? `Name: ${name}` : '',
       handle ? `Brand / IG: ${handle}` : '',
       goal ? `Focus: ${goal}` : ''
     ].filter(Boolean);
-
     window.open(buildWhatsAppHref(lines.join('\n')), '_blank', 'noopener,noreferrer');
   });
 }
 
-/* OWNER-ONLY STUDIO DRAWER (Triggered via ?edit=1 or Shift+E so clients never see template buttons) */
+/* OWNER-ONLY STUDIO DRAWER (?edit=1 or Shift+E) */
 function openStudio() {
   document.getElementById('edName').value = state.ownerName;
   document.getElementById('edEmail').value = state.email;
   document.getElementById('edWa').value = state.whatsapp || '';
-
-  document.getElementById('studioBrandRows').innerHTML = state.brands
-    .map(
-      (b, i) => `
-      <div class="studio-block">
-        <h3>${escapeHtml(b.name)} (${escapeHtml(b.handle)})</h3>
-        <div class="studio-grid">
-          <label>Monthly Spend (₹)<input type="number" data-b="${i}" data-f="adSpend" value="${b.adSpend}" /></label>
-          <label>Monthly Volume<input type="number" data-b="${i}" data-f="conversions" value="${b.conversions}" /></label>
-          <label>Unit Value (₹)<input type="number" data-b="${i}" data-f="aov" value="${b.aov}" /></label>
-          <label>Margin Note<input type="text" data-b="${i}" data-f="marginNote" value="${escapeHtml(b.marginNote)}" /></label>
-        </div>
-      </div>`
-    )
-    .join('');
-
+  document.getElementById('studioBrandRows').innerHTML = state.brands.map((b, i) => `
+    <div class="studio-block">
+      <h3>${escapeHtml(b.name)} (${escapeHtml(b.handle)})</h3>
+      <div class="studio-grid">
+        <label>Monthly Spend (₹)<input type="number" data-b="${i}" data-f="adSpend" value="${b.adSpend}" /></label>
+        <label>Monthly Volume<input type="number" data-b="${i}" data-f="conversions" value="${b.conversions}" /></label>
+        <label>Unit Value (₹)<input type="number" data-b="${i}" data-f="aov" value="${b.aov}" /></label>
+        <label>Margin Note<input type="text" data-b="${i}" data-f="marginNote" value="${escapeHtml(b.marginNote)}" /></label>
+      </div>
+    </div>`).join('');
   document.getElementById('studioBackdrop').hidden = false;
   document.getElementById('studioDrawer').hidden = false;
 }
@@ -403,49 +365,38 @@ function initOwnerStudio() {
       state.ownerName = document.getElementById('edName').value.trim() || DEFAULT_CONFIG.ownerName;
       state.email = document.getElementById('edEmail').value.trim() || DEFAULT_CONFIG.email;
       state.whatsapp = document.getElementById('edWa').value.trim();
-
-      document.querySelectorAll('#studioBrandRows input[data-b]').forEach((inp) => {
-        const idx = Number(inp.dataset.b);
+      document.querySelectorAll('#studioBrandRows input').forEach((inp) => {
+        const bi = Number(inp.dataset.b);
         const f = inp.dataset.f;
-        state.brands[idx][f] = f === 'marginNote' ? inp.value.trim() : Math.max(0, Number(inp.value) || 0);
+        state.brands[bi][f] = f === 'marginNote' ? inp.value.trim() : Math.max(0, Number(inp.value) || 0);
       });
-
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch {}
-      renderAll();
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      syncDynamicMetrics();
       closeStudio();
     });
   }
 
   if (resetBtn) {
     resetBtn.addEventListener('click', () => {
-      try {
-        localStorage.removeItem(STORAGE_KEY);
-      } catch {}
+      localStorage.removeItem(STORAGE_KEY);
       state = structuredClone(DEFAULT_CONFIG);
-      renderAll();
+      syncDynamicMetrics();
       closeStudio();
     });
   }
 
-  // Secret owner shortcut: Shift + E or ?edit=1 in URL
+  if (new URLSearchParams(window.location.search).get('edit') === '1') openStudio();
   document.addEventListener('keydown', (e) => {
-    const tag = (e.target && e.target.tagName) || '';
-    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-    if (e.shiftKey && e.key.toLowerCase() === 'e') {
-      e.preventDefault();
+    if (e.shiftKey && e.key.toLowerCase() === 'e' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) {
       openStudio();
     }
   });
-
-  if (window.location.search.includes('edit=1')) {
-    openStudio();
-  }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  renderAll();
+  syncDynamicMetrics();
+  initFilters();
+  initLightbox();
   initBriefForm();
   initOwnerStudio();
 });
