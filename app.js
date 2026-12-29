@@ -1,9 +1,9 @@
-const STORAGE_KEY = 'harsh_bharadwaj_editorial_v4';
+const STORAGE_KEY = 'harsh_bharadwaj_editorial_v5';
 
 const DEFAULT_CONFIG = {
   ownerName: 'Harsh Bharadwaj',
   ownerPractice: 'Brand Strategy & Commercial Growth',
-  email: 'harshsharmasince2004@gmail.com',
+  email: 'githubmail99@gmail.com',
   whatsapp: '919817523917',
   brands: [
     {
