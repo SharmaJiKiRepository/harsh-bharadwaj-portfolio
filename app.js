@@ -1,10 +1,10 @@
-const STORAGE_KEY = 'harsh_bharadwaj_editorial_v3';
+const STORAGE_KEY = 'harsh_bharadwaj_editorial_v4';
 
 const DEFAULT_CONFIG = {
   ownerName: 'Harsh Bharadwaj',
   ownerPractice: 'Brand Strategy & Commercial Growth',
-  email: 'harsh@harshbharadwaj.com',
-  whatsapp: '',
+  email: 'harshsharmasince2004@gmail.com',
+  whatsapp: '919817523917',
   brands: [
     {
       id: 'amintiri',
